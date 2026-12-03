@@ -15,4 +15,5 @@
 
 ## 用餐地址
 
-https://nanamiaoi.github.io/Reverberation/
+https://nanamiaoi.github.io/Reverberation/（无法正常显示）
+请点击：https://nanami010.itch.io/reverberation
